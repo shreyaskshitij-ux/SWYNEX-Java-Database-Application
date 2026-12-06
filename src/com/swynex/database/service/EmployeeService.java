@@ -17,11 +17,12 @@ public class EmployeeService {
             System.out.println("Employee name cannot be empty!");
             return false;
         }
-        if (employee.getEmail() == null || !employee.getEmail().matches( "^[A-Za-z0-9+_.-]+@[A-Za-z0-9.-]+$")) 
-          {
-            System.out.println("Invalid email address!");
-            return false;
-        }
+        if (employee.getEmail() == null || !employee.getEmail().matches("^[A-Za-z0-9+_.-]+@[A-Za-z0-9-]+(\\.[A-Za-z0-9-]+)+$")) 
+        {
+
+        	    System.out.println("Invalid email address!");
+        	    return false;
+        	}
 
         if (employee.getDepartment() == null || employee.getDepartment().trim().isEmpty())
           {
@@ -67,11 +68,12 @@ public class EmployeeService {
             return false;
         }
 
-        if (employee.getEmail() == null || !employee.getEmail().matches( "^[A-Za-z0-9+_.-]+@[A-Za-z0-9.-]+$")) 
-          {
-            System.out.println("Invalid email address!");
-            return false;
-        }
+        if (employee.getEmail() == null || !employee.getEmail().matches("^[A-Za-z0-9+_.-]+@[A-Za-z0-9-]+(\\.[A-Za-z0-9-]+)+$")) 
+        {
+
+        	    System.out.println("Invalid email address!");
+        	    return false;
+        	}
 
         if (employee.getDepartment() == null || employee.getDepartment().trim().isEmpty())
             {
