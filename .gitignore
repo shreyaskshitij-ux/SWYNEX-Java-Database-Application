@@ -1,0 +1,19 @@
+
+# Java compiled files
+*.class
+target/
+bin/
+
+# Eclipse files
+.metadata/
+.settings/
+.classpath
+.project
+
+# Local environment and secrets
+.env
+*.properties
+
+# Operating system files
+.DS_Store
+Thumbs.db
